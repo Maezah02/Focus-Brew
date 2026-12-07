@@ -1,3 +1,4 @@
+
 # Focus & Brew ☕📚
 
 ## About
@@ -6,7 +7,7 @@ Focus & Brew is a study timer designed to help students stay focused while takin
 
 ## Demo
 
-[Focus & Brew Demo](Desktop/focus-brew-demo.gif)
+![Focus & Brew Demo](focus-brew-demo.gif)
 
 ## Materials Needed
 
@@ -28,7 +29,7 @@ Focus & Brew is a study timer designed to help students stay focused while takin
 6. Upload the code to your ESP32.
 7. Attach the 3D-printed pencil and coffee cup to the servo motor and assemble the device.
 
-
+## How to Use It
 
 - **Left button:** Press to start or pause the study timer.
 - **Right button:** Press during a break to get another AI activity recommendation. Hold for two seconds to reset the current timer.
@@ -38,4 +39,4 @@ Focus & Brew is a study timer designed to help students stay focused while takin
 
 ## More Information
 
-Visit my [blog]([https://example.com](https://maria-meets-hardware.mta2152.chatgpt.site/projects/project-4)) to learn more about the design process of Focus & Brew.
+Visit my [blog](https://maria-meets-hardware.mta2152.chatgpt.site/projects/project-4) to learn more about the design process of Focus & Brew.
