@@ -7,7 +7,9 @@ Focus & Brew is a study timer designed to help students stay focused while takin
 
 ## Demo
 
-![Focus & Brew Demo](focus-brew-demo.gif)
+<p align="center">
+  <img src="focus-brew-demo.gif" alt="Focus & Brew Demo">
+</p>
 
 ## Materials Needed
 
